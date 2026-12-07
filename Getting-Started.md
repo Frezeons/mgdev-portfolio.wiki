@@ -10,19 +10,19 @@
 git clone <repo-url>
 cd mgdev-portfolio
 npm install
-npm run dev        # next dev -p 3004
+npm run dev        # next dev
 ```
-Open `http://localhost:3004`.
+Open `http://localhost:3000`.
 
 | Script | Command | Purpose |
 |---|---|---|
-| `dev` | `next dev -p 3004` | Development server |
+| `dev` | `next dev` | Development server |
 | `build` | `next build` | Production build |
-| `start` | `next start -p 3004` | Serve the built app |
+| `start` | `next start` | Serve the built app |
 | `lint` | `eslint` | `eslint.config.mjs` (Next core-web-vitals + TypeScript rules) |
 
 ## Port
-Port `3004` is fixed with `-p` in `package.json`; the `PORT` environment variable does not override it.
+The scripts set no port, so the Next.js default `3000` is used. For another port pass the Next.js CLI `-p` flag (e.g. `npm run dev -- -p 3001`).
 
 ## Environment variables
 None. The code has no `process.env` reads and there is no `.env.example`. The site needs no keys.

@@ -10,19 +10,19 @@
 git clone <depo-url>
 cd mgdev-portfolio
 npm install
-npm run dev        # next dev -p 3004
+npm run dev        # next dev
 ```
-Tarayıcıda `http://localhost:3004`.
+Tarayıcıda `http://localhost:3000`.
 
 | Script | Komut | Amaç |
 |---|---|---|
-| `dev` | `next dev -p 3004` | Geliştirme sunucusu |
+| `dev` | `next dev` | Geliştirme sunucusu |
 | `build` | `next build` | Üretim derlemesi |
-| `start` | `next start -p 3004` | Derlenmiş uygulamayı sunar |
+| `start` | `next start` | Derlenmiş uygulamayı sunar |
 | `lint` | `eslint` | `eslint.config.mjs` (Next core-web-vitals + TypeScript kuralları) |
 
 ## Port
-Port `3004`, `package.json` içinde `-p` ile sabittir; `PORT` ortam değişkeni bunu ezmez.
+Script'ler port belirtmez, bu yüzden Next.js varsayılanı `3000` kullanılır. Başka bir port için Next.js CLI'nin `-p` bayrağı verilebilir (ör. `npm run dev -- -p 3001`).
 
 ## Ortam değişkenleri
 Yok. Kodda `process.env` okuması bulunmuyor ve `.env.example` dosyası yok. Site hiçbir anahtar gerektirmez.
